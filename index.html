@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>莎士比亞 A–Z：26 個經典詞彙</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>莎士比亞 A–Z</h1>
+  <p>26 個詞彙，26 句劇本金句，配上印象派油畫。</p>
+  <nav id="letters" aria-label="選擇字母"></nav>
+</header>
+<main>
+  <figure>
+    <img id="painting" alt="">
+    <figcaption id="credit"></figcaption>
+  </figure>
+  <section aria-live="polite">
+    <h2 id="word" lang="en"></h2>
+    <p id="meaning"></p>
+    <blockquote id="quote" lang="en"></blockquote>
+    <p id="translation"></p>
+    <p id="source"></p>
+    <div class="buttons">
+      <button id="playWord" type="button">聽詞彙</button>
+      <button id="playQuote" type="button">聽金句</button>
+    </div>
+    <p id="message" role="status"></p>
+    <div class="buttons">
+      <button id="prev" type="button" class="plain">← 上一個</button>
+      <button id="next" type="button" class="plain">下一個 →</button>
+    </div>
+  </section>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
